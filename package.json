@@ -118,7 +118,7 @@
 		"proj4": "^2.20.8",
 		"satori": "^0.26.0",
 		"schema-dts": "^2.0.0",
-		"sharp": "^0.34.5",
+		"sharp": "^0.35.6",
 		"size-limit": "^12.1.0",
 		"svelte": "5.58.0",
 		"svelte-check": "^4.7.5",
@@ -150,10 +150,10 @@
 		"drizzle-orm": "^0.45.2",
 		"fontkit": "2.0.4",
 		"gray-matter": "^4.0.3",
-		"js-yaml": "^4.3.1",
+		"js-yaml": "^4.3.3",
 		"layerchart": "2.0.0-next.63",
 		"lru-cache": "^11.3.6",
-		"maplibre-gl": "^5.24.0",
+		"maplibre-gl": "^5.24.1",
 		"marked": "^14.1.4",
 		"opening_hours": "^3.13.0",
 		"pdfkit": "0.17.2",
@@ -166,7 +166,8 @@
 	"pnpm": {
 		"overrides": {
 			"devalue@>=5.6.3 <5.8.1": ">=5.8.1",
-			"cookie@<0.7.0": ">=0.7.0"
+			"cookie@<0.7.0": ">=0.7.0",
+			"js-yaml@>=3 <3.15.2": "^3.15.2"
 		}
 	},
 	"imports": {
